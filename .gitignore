@@ -1,0 +1,5 @@
+bin/
+*.zst
+*.pcap
+data/
+output/
